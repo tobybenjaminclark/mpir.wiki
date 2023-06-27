@@ -1,3 +1,6 @@
+### What is a Type?
+Types refer to the **categorisation** or **category of data**. This determines the operations that can be applied to the data, and the memory needed to store it. Most languages have in-built types such as `int`, `bool`, `char` and `float`. Furthermore some languages support 'object' types, such as Java & Python, which allows for more structured storing of data. MPIR aims to extend the default type system, allowing for refinement types, which are explained below.
+
 ### What is a Refinement Type?
 Refinement types are a powerful extension to a programming language's type system that **allow developers to specify more precise rules** on the values that variables can hold. This is done by specifying a `ruleset` (set of boolean constraints) on the chosen type. This allows us to statically (at compile-time) evaluate for a wider range of errors, and provide stronger assurance regarding correctness.
 
